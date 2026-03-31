@@ -1,0 +1,6 @@
+date,month,weekday,is_holiday,weather,passenger_count
+2024-06-01,6,6,0,sunny,18234
+2024-06-02,6,7,0,cloudy,17402
+2024-06-03,6,1,0,rainy,15983
+2024-06-04,6,2,0,sunny,16845
+
